@@ -38,6 +38,8 @@ cd Task1_Tests
 
 The output is a file called `trace.txt` that is copied into the folder.
 It contains all occurrences of the `sched_switch` event that monitoring scheduling decisions.
+Check `kernel/sched/core.c` to find the place where `trace_sched_switch` is invoked inside the `__schedule` function.
+
 The testing scripts configure *tracefs* to trace this event on the entangled CPUs.
 Its contents look like this:
 
